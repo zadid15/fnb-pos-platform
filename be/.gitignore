@@ -1,0 +1,8 @@
+# Go build
+bin/
+tmp/
+*.exe
+*.out
+
+# Go test
+.coverage

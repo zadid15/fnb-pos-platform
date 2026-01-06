@@ -94,7 +94,7 @@ If you want to:
 - Suggest better patterns
 - Add features
 
-Please read **CONTRIBUTING.md** first.
+Please read **CONTRIBUTING.md** first.g
 
 ---
 
